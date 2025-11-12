@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h2>Dictionary App</h2>
+    <input type="text" id="word" placeholder="Enter a word">
+    <button id="getDefinition">Get Definition</button>
+    <p id="definition"></p>
+
+    <!-- smp-1 -->
+    <h1 id="title"></h1>
+    <p id="desc"></p>
+    <div id="media"></div>
+    <input type="date" id="datePicker">
+    <button onclick="loadAPOD()">Get Picture</button>
+
+    <!-- mp-1 -->
+     <h2 id="sentence"></h2>
+  <textarea id="input" rows="4" cols="50" placeholder="Start typing here..."></textarea>
+  <p id="result"></p>
+  <button onclick="startTest()">New Sentence</button>
+
+  <!-- mp-2 -->
+   <h1>Air Quality Checker</h1>
+  <select id="citySelect" onchange="getAQI()">
+    <option value="12.9716,77.5946">Bangalore</option>
+    <option value="28.7041,77.1025">Delhi</option>
+    <option value="19.0760,72.8777">Mumbai</option>
+    <option value="13.0827,80.2707">Chennai</option>
+  </select>
+
+  <h2 id="aqi"></h2>
+  <p id="pollutants"></p>
+  <p id="advice"></p>
+    <script src="script.js"></script>
+</body>
+
+</html>
